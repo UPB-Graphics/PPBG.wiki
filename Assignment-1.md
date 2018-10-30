@@ -2,9 +2,8 @@
 
 ## Description ##
 
-```
-Implement a basic depth-of-field simulation using Framebuffers and screen space processing using the multi-pass rendering technique
-```
+**Implement a basic depth-of-field simulation using Framebuffers and screen space processing using the multi-pass rendering technique**
+
 ## Resources ##
  * General information: https://en.wikipedia.org/wiki/Depth_of_field
  * [Implementing realistic depth of field in OpenGL](http://fileadmin.cs.lth.se/cs/education/edan35/lectures/12dof.pdf)

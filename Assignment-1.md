@@ -11,7 +11,7 @@ Implement a basic depth-of-field simulation using Framebuffers and screen space 
 
 ## Deadline ##
 
-* 19 November 2018 23:55 *(soft deadline)*
+* 19 November 2018 23:59 *(soft deadline)*
 * After the soft deadline, penalty is **10 pct/per day** up to a maximum of **50% (100 pct)**
 
 ## Tasks

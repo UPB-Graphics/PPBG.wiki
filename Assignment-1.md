@@ -7,7 +7,7 @@ Implement a basic depth-of-field simulation using Framebuffers and screen space 
 ## Resources ##
  * General information: https://en.wikipedia.org/wiki/Depth_of_field
  * [Implementing realistic depth of field in OpenGL](http://fileadmin.cs.lth.se/cs/education/edan35/lectures/12dof.pdf)
- * [Depth of Field **DEMO**](https://www.dropbox.com/s/t4e62cry0myyzv4/Depth%20of%20Field%20demo.zip?dl=0)
+ * [Depth of Field **DEMO**](https://www.dropbox.com/s/t4e62cry0myyzv4/Depth%20of%20Field%20demo.zip?dl=1)
 
 ## Deadline ##
 

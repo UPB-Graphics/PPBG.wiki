@@ -2,13 +2,12 @@
 
 ## Description ##
 
-```
 Implement a basic depth-of-field simulation using Framebuffers and screen space processing using the multi-pass rendering technique
-```
+
 ## Resources ##
  * General information: https://en.wikipedia.org/wiki/Depth_of_field
  * [Implementing realistic depth of field in OpenGL](http://fileadmin.cs.lth.se/cs/education/edan35/lectures/12dof.pdf)
- * [Depth of Field demo](https://www.dropbox.com/s/t4e62cry0myyzv4/Depth%20of%20Field%20demo.zip?dl=0)
+ * [Depth of Field **DEMO**](https://www.dropbox.com/s/t4e62cry0myyzv4/Depth%20of%20Field%20demo.zip?dl=0)
 
 ## Deadline ##
 
@@ -42,7 +41,7 @@ Implement a basic depth-of-field simulation using Framebuffers and screen space 
    - use only shader code (gl_FragCoord and the mouse-position sent as uniform to shader)
  - Add a toggle-key event to enable/disable focus point movement using the mouse **[5 pct]**
  - Add a keyboard input to change increase/decrease `focalLength` and `aperture size` **[5 pct]**
- - Readme + cod: **[10 pct]**
+ - Readme + code: **[10 pct]**
 
 #### Total: 200 pct ####
 

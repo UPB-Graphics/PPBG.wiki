@@ -34,7 +34,7 @@ Implement a basic depth-of-field simulation using Framebuffers and screen space 
 	   * `output`: default framebuffer (screen)
  - Circle of confusion can be computed using the following formula (please see the provided referenced paper)
 ```cpp
-int blurSize = int(((A * F) / D) * abs((P - D) / (P - F)));
+int blurKernelRadius = int(((A * F) / D) * abs((P - D) / (P - F)));
 // A - aperture (default value of 20 in provided demo)
 // F - focal length (default value of 0.5 in provided demo)
 // D - distance to object (in this case each fragment position from a FragmentShader)

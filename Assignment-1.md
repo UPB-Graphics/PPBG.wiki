@@ -32,6 +32,14 @@ Implement a basic depth-of-field simulation using Framebuffers and screen space 
 	 - second pass - blur vertically
 	   * `input`: blur FBO
 	   * `output`: default framebuffer (screen)
+ - Circle of confusion can be computed using the following formula (please see the provided referenced paper)
+```cpp
+int blurSize = int(((A * F) / D) * abs((P - D) / (P - F)));
+// A - aperture (default value of 20 in provided demo)
+// F - focal length (default value of 0.5 in provided demo)
+// D - distance to object (in this case each fragment position from a FragmentShader)
+// P - distance to focal point (fragment under the mouse position)
+```
  - Simulate refocus-time (eye-adaptation) over a short period of time **[30 pct]**
    - Use a formula to simualte the eye adaptation time when focus distance is changed suddenly between far and near focus distances
    - Use some sort of interpolation between the actual `focusDistance` and the `targetFocusDistance` over a certain numer of frames / time interval

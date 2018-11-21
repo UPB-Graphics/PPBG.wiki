@@ -11,7 +11,7 @@ Implement a basic depth-of-field simulation using Framebuffers and screen space 
 
 ## Deadline ##
 
-* 19 November 2018 23:59 *(soft deadline)*
+* 22 November 2018 23:59 *(soft deadline)*
 * After the soft deadline, penalty is **10 pct/per day** up to a maximum of **50% (100 pct)**
 
 ## Tasks
@@ -44,6 +44,10 @@ int blurKernelRadius = int(((A * F) / D) * abs((P - D) / (P - F)));
    - Use a formula to simualte the eye adaptation time when focus distance is changed suddenly between far and near focus distances
    - Use some sort of interpolation between the actual `focusDistance` and the `targetFocusDistance` over a certain numer of frames / time interval
    - Target focus distance can be extracted by using a simple `SSBO<float>` and save the focusDistance from the fragment shader
+```cpp
+ssbo->ReadBuffer(); // required to bring data from GPU to CPU
+ssbo->GetBuffer(); // access buffer data
+```
  - Allow the user to move the focus point using the mouse position **[10 pct]**
  - Show the focus point on screen by rendering a red circle with the radius of 10 pixeles in screen space around the focus point **[10 pct]**
    - use only shader code (gl_FragCoord and the mouse-position sent as uniform to shader)

@@ -16,7 +16,7 @@ Implement a Screen-Space-Reflections demo where reflections can be seen on the s
 ## Tasks
 
  - Create a simple scene for simulating screen-space reflections as in the demo **[20 pct]**
- - Render a sky-box (as shown in the `Environment Mapping` assignment) **[10 pct]**
+ - Render a sky-box (as shown in the `Environment Mapping` assignment) **[15 pct]**
  - Render the scene in an FBO using a custom Render to Target shader **[10 pct]**
    - 1 output texture for diffuse color
    - 1 output texture for world positions
@@ -85,12 +85,12 @@ Implement a Screen-Space-Reflections demo where reflections can be seen on the s
 ```
  - Compute the final output image by composing the SSR output with the rest of the scene data  **[10 pct]**
    - Apply a small blur effect (kernel size of 3) over the SSR before composing (can be a naive bluring with 2 fors)
- - Simulate any kind of image distortion at the surface of the water **[15 pct]**
+ - Simulate any kind of image distortion on the surface of the water **[15 pct]**
    - In demo it's used a combination of `sin` and `cos` to affect
    - Should look plausible... (not exaggerated)
  - Update FBO resolution when the screen/window is resized **[5 pct]**
 **
- - README: **[10 pct]**
+ - README: **[5 pct]**
 
 #### Total: 200 pct ####
 

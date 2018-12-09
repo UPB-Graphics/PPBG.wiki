@@ -54,8 +54,8 @@ Implement a Screen-Space-Reflections demo where reflections can be seen on the s
 // Please read the provided documentation as well to better understand the technique
 -> for each terrain sample
 	-> test if pixel is reflective (diffuse.a > 0)
-  	-> if true
-	    -> get the world position
+	-> if true
+		-> get the world position
 		-> compute the reflected ray
 			-> reflect(eyeToFragment, pixel_world_normal);
 
@@ -67,7 +67,7 @@ Implement a Screen-Space-Reflections demo where reflections can be seen on the s
 		-> while no reflected surface is found
 			// stop after a certain number of steps if nothing is found (can be 100, 500, 1000 ... depends on the scene/sampling step)
 			-> compute next world position (starting from the terrain point)
-		 			samplePos += reflectedRay * samplingStep;
+				samplePos += reflectedRay * samplingStep;
 
 			-> compute the NDC space for new samplePos
 				vec4 ndc = Projection * View * vec4(pos, 1);

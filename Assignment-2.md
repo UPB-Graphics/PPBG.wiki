@@ -77,8 +77,9 @@ Implement a Screen-Space-Reflections demo where reflections can be seen on the s
 					vec4 smc = ndc * 0.5 + 0.5;
 
 			-> sample the depth information for the new point (from the depth texture)
-				-> compare sampled depth with the sample depth (smc.z)
-				-> if the 2 values are very close (in demo: 0.0005) it means that a reflected point was found
+				-> compare sampled depth (from the depthTexture using the smc.xy coordinates) with the current sample depth (smc.z)
+				-> if the 2 values are very close (in demo: 0.00005) it means that a reflected point was found
+					float nDepth = texture(depthTexture, smc.xy).x;
 					(smc.z - nDepth < 0.00005 && smc.z > nDepth)
 					-> sample the diffuse_color texture
 					-> output the diffuse.rgb for the reflected point multiplied by the pixel reflective factor (terrain diffuse.a)

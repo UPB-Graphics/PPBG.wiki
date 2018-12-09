@@ -83,6 +83,7 @@ Implement a Screen-Space-Reflections demo where reflections can be seen on the s
 					(smc.z - nDepth < 0.00005 && smc.z > nDepth)
 					-> sample the diffuse_color texture
 					-> output the diffuse.rgb for the reflected point multiplied by the pixel reflective factor (terrain diffuse.a)
+	-> if no reflective sample was found output default non-reflective information: vec4(0)
 ```
  - Compute the final output image by composing the SSR output with the rest of the scene data  **[10 pct]**
    - Apply a small blur effect (kernel size of 3) over the SSR before composing (can be a naive bluring with 2 fors)

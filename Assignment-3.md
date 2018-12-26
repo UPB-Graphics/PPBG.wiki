@@ -10,6 +10,7 @@ Implement a simple canvas painting tool using Compute Shader.
    - Key `-` (eraser brush)
    - Key `[` and `]` - control brush radius
    - Keypad `0-9` (control brush opacity - not mandatory)
+   - Key `S` saves the current canvas painting to local file `awesome.png`
 
 ## Deadline ##
 

@@ -13,7 +13,7 @@ Implement a Screen-Space-Reflections demo where reflections can be seen on the s
 * 14 December 2018 23:59 *(soft deadline)*
 * After the soft deadline, penalty is **10 pct/per day** up to a maximum of **50% (100 pct)**
 
-## Tasks
+## Tasks ##
 
  - Create a simple scene for simulating screen-space reflections as in the demo **[20 pct]**
  - Render a sky-box (as shown in the `Environment Mapping` assignment) **[15 pct]**

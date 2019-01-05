@@ -57,7 +57,7 @@ Implement a Screen-Space-Reflections demo where reflections can be seen on the s
 	-> if true
 		-> get the world position
 		-> compute the reflected ray
-			-> reflectedRay = reflect(eyeToFragment, pixel_world_normal);
+			-> reflectedRay = reflect(eyeToFragment, normalize(pixel_world_normal));
 			-> reflectedRay = normalize(reflectedRay);
 
 		-> define sampling step
